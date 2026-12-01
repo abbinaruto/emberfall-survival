@@ -31,4 +31,4 @@ Deterministic screenshot scenes: open `?shot=start|play|night|build&seed=1` — 
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=makefun-mudflat-potato-flapjack&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=x4x7sknz&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
